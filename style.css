@@ -499,6 +499,27 @@ header {
   transform: translateX(4px);
 }
 
+.card-footer .project-link + .project-link {
+  margin-left: 1rem;
+}
+
+.project-link:focus-visible,
+.btn:focus-visible,
+.nav-links a:focus-visible {
+  outline: 3px solid #93c5fd;
+  outline-offset: 3px;
+  border-radius: 10px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
 /* Footer */
 footer {
   background-color: var(--nav-bg);
