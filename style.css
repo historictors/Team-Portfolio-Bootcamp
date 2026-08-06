@@ -317,6 +317,9 @@ header {
   opacity: 0;
   position: relative;
   overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
 }
 
 .feature-card::before {
@@ -354,6 +357,14 @@ header {
 .feature-card p {
   color: var(--text-muted);
   font-size: 0.95rem;
+  margin-bottom: 1.5rem;
+  flex-grow: 1;
+}
+
+.feature-card .btn-group {
+  margin-top: auto;
+  justify-content: flex-start;
+  padding-top: 0.5rem;
 }
 
 /* Projects Grid & Glassmorphic Cards */
